@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+    <header>
+        <header class="header">
+            <div class="logo">
+                <a class="navbar-brand" href="portfolio.html"><img src="Harri.logo.jpeg" alt="portfolio-logo"
+                    style="width: 175px; height: 130px;">
+                </a>
+            </div>
+            <button class="hamburger" aria-label="Toggle navigation">
+                <span class="hamburger-box">
+                    <span class="hamburger-inner"></span>
+                </span>
+            </button>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link" id="home-link">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about-me.html" class="nav-link" id="about-link">ABOUT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="portfolio.html" class="nav-link" id="portfolio-link">PORTFOLIO</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link" id="contactlink">CONTACT</a>
+                    </li>
+                </ul>
+            </nav>
+    </header>
+    <main>
+        <div class="portfolio-container">
+            <div class="collection" id="graphics-works">
+                <h2>Sales DashBoard Project</h2>
+                <div class="item-card">
+                    <p>
+                        Designed and developed an interactive Sales Dashboard using Microsoft Excel and Tableau over a 2-month period in the role of Data Analyst. I collected and cleaned raw sales data from Excel files, performed data transformation and analysis to identify trends, and created dynamic visuals — including total and monthly revenue, sales by region, product, and salesperson, top-performing and underperforming products, and period-over-period sales comparisons. I ensured the dashboard was user-friendly and automatically refreshed with new data. Key skills and tools applied include data cleaning and transformation, advanced Excel formulas and SQL queries, and data visualization best practices, alongside clear communication of insights to support business decision-making. The dashboard enabled faster, more accurate insight into sales performance, helped leadership monitor progress toward revenue goals, and highlighted areas for improvement to drive better sales strategies.
+                        </p>
+                        
+                </div>
+                <!-- Add more items here -->
+              </div>
+          </div>
+    </main>
+    <script>
+        /* // Get the Masonry container
+        const masonryContainer = document.querySelector('.masonry-container');
+
+        // Function to load more items
+        function loadMoreItems() {
+        // Create new Masonry items
+        const newItems = [
+            '<div class="masonry-item"><img src="image3.jpg" alt="Design 3"></div>',
+            '<div class="masonry-item"><img src="image4.jpg" alt="Design 4"></div>',
+            // Add more items
+        ];
+
+        // Append new items to Masonry container
+        newItems.forEach((item) => {
+            masonryContainer.insertAdjacentHTML('beforeend', item);
+        });
+        }
+
+        // Add event listener to load more items on scroll
+        window.addEventListener('scroll', () => {
+        const scrollPosition = window.scrollY + window.innerHeight;
+        const containerBottom = masonryContainer.offsetTop + masonryContainer.offsetHeight;
+
+        if (scrollPosition >= containerBottom) {
+            loadMoreItems();
+        }
+        });
+
+
+        Filtering:
+
+        // Get the filter buttons
+        const filterButtons = document.querySelectorAll('.filter-button');
+
+        // Add event listener to filter buttons
+        filterButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+            const filterValue = button.getAttribute('data-filter');
+
+            // Get the Masonry items
+            const masonryItems = masonryContainer.children;
+
+            // Filter Masonry items
+            Array.from(masonryItems).forEach((item) => {
+            if (filterValue === 'all' || item.classList.contains(filterValue)) {
+                item.style.display = 'block';
+            } else {
+                item.style.display = 'none';
+            }
+            });
+        });
+        });
+
+
+        Animation:
+
+        // Get the Masonry items
+        const masonryItems = masonryContainer.children;
+
+        // Add animation to Masonry items
+        Array.from(masonryItems).forEach((item) => {
+        item.style.opacity = 0;
+        item.style.transform = 'scale(0.5)';
+
+        // Animate item on scroll
+        window.addEventListener('scroll', () => {
+            const itemTop = item.offsetTop;
+            const scrollPosition = window.scrollY + window.innerHeight;
+
+            if (scrollPosition >= itemTop) {
+            item.style.opacity = 1;
+            item.style.transform = 'scale(1)';
+            item.style.transition = 'opacity 0.5s, transform 0.5s';
+            }
+        });
+        }); */
+
+        // JavaScript to toggle the hamburger menu
+         const hamburger = document.querySelector('.hamburger');
+         const navLinks = document.querySelector('.nav-links');
+
+         hamburger.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+         });
+    </script>
+    <footer class="footer">
+        <div class="footer-content">
+            <h2 class="footer-title">Let's work together</h2>
+            <div class="footer-links">
+                <ul class="footer-nav">
+                    <li><a href="about.html">ABOUT ME</a></li>
+                    <li><a href="portfolio.html">PORTFOLIO</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <section class="footer-address">
+                <p>Katsina street, barnawa</p>
+                <p class="p-mail"><a href="mailto:hariratuademoh8@gmail.com">hariratuademoh8@gmail.com</a></p>
+            </section>
+        </div>
+    </footer>
+</body>
+</html>
